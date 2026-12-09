@@ -1,0 +1,8 @@
+[project]
+name = "sec20-aec-latency"
+version = "0.1.0"
+description = "Acoustic echo canceller calibration trading residual-echo accuracy against payload size"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
